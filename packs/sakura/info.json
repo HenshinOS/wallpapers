@@ -1,0 +1,11 @@
+{
+  "id": "sakura",
+  "version": 1,
+  "name": {
+    "en": "Sakura",
+    "id": "Sakura"
+  },
+  "author": "HenshinOS",
+  "license": "CC-BY-SA-4.0",
+  "moving": false
+}

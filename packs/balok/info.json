@@ -1,0 +1,11 @@
+{
+  "id": "balok",
+  "version": 1,
+  "name": {
+    "en": "Cubes",
+    "id": "Balok"
+  },
+  "author": "HenshinOS",
+  "license": "CC-BY-SA-4.0",
+  "moving": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ombak-gerak",
+  "version": 1,
+  "name": {
+    "en": "Waves in motion",
+    "id": "Ombak bergerak"
+  },
+  "author": "HenshinOS",
+  "license": "CC-BY-SA-4.0",
+  "moving": true
+}

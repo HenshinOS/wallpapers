@@ -1,0 +1,11 @@
+{
+  "id": "pita-gerak",
+  "version": 1,
+  "name": {
+    "en": "Ribbon in motion",
+    "id": "Pita bergerak"
+  },
+  "author": "HenshinOS",
+  "license": "CC-BY-SA-4.0",
+  "moving": true
+}

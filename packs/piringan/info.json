@@ -1,0 +1,11 @@
+{
+  "id": "piringan",
+  "version": 1,
+  "name": {
+    "en": "Hoops",
+    "id": "Lingkar"
+  },
+  "author": "HenshinOS",
+  "license": "CC-BY-SA-4.0",
+  "moving": false
+}

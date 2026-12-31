@@ -1,0 +1,11 @@
+{
+  "id": "simpul",
+  "version": 1,
+  "name": {
+    "en": "Knot",
+    "id": "Simpul"
+  },
+  "author": "HenshinOS",
+  "license": "CC-BY-SA-4.0",
+  "moving": true
+}

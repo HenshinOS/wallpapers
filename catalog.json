@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "wallpapers": [
+    {
+      "id": "pita-gerak",
+      "version": 1,
+      "name": {
+        "en": "Ribbon in motion",
+        "id": "Pita bergerak"
+      },
+      "moving": true,
+      "size": 1951247,
+      "sha256": "e2866b5a681678ca3a326bde9cbf3280f0d7c9216ebc54671eec617bdc1c47de",
+      "preview": "previews/pita-gerak.webp",
+      "file": "v1/pita-gerak-1.zip"
+    },
+    {
+      "id": "simpul",
+      "version": 1,
+      "name": {
+        "en": "Knot",
+        "id": "Simpul"
+      },
+      "moving": true,
+      "size": 1715518,
+      "sha256": "24f1560e21899bae9e76156e06eb4eace8628a0ed5b7e37a86ecca1450d09ee9",
+      "preview": "previews/simpul.webp",
+      "file": "v1/simpul-1.zip"
+    },
+    {
+      "id": "malam",
+      "version": 1,
+      "name": {
+        "en": "Night ribbon",
+        "id": "Pita malam"
+      },
+      "moving": false,
+      "size": 249982,
+      "sha256": "19245930752005bfc6b4ab12bd62e5d556d933e6d04db2fdde339ae35fe7abbc",
+      "preview": "previews/malam.webp",
+      "file": "v1/malam-1.zip"
+    },
+    {
+      "id": "balok",
+      "version": 1,
+      "name": {
+        "en": "Cubes",
+        "id": "Balok"
+      },
+      "moving": false,
+      "size": 321925,
+      "sha256": "31597dcb936d037f2d602a17b56091ef8dc4b603e785e868a49a6fa616add703",
+      "preview": "previews/balok.webp",
+      "file": "v1/balok-1.zip"
+    },
+    {
+      "id": "ombak-gerak",
+      "version": 1,
+      "name": {
+        "en": "Waves in motion",
+        "id": "Ombak bergerak"
+      },
+      "moving": true,
+      "size": 914022,
+      "sha256": "42226f783616f753893646e5346eaed8e8eb4dfb27ced8e88e8c71f7a4adad97",
+      "preview": "previews/ombak-gerak.webp",
+      "file": "v1/ombak-gerak-1.zip"
+    },
+    {
+      "id": "cincin",
+      "version": 1,
+      "name": {
+        "en": "Rings",
+        "id": "Cincin"
+      },
+      "moving": false,
+      "size": 285070,
+      "sha256": "882b1e82f41646713ea83bb182db29c2fd9be46b842d65d69e89b78b07651e00",
+      "preview": "previews/cincin.webp",
+      "file": "v1/cincin-1.zip"
+    },
+    {
+      "id": "pilin",
+      "version": 1,
+      "name": {
+        "en": "Helix",
+        "id": "Pilin"
+      },
+      "moving": false,
+      "size": 238999,
+      "sha256": "33cd394d4ed3475069293a208155403dea232e5eb9fe04db0b9c10c13ba53043",
+      "preview": "previews/pilin.webp",
+      "file": "v1/pilin-1.zip"
+    },
+    {
+      "id": "sakura",
+      "version": 1,
+      "name": {
+        "en": "Sakura",
+        "id": "Sakura"
+      },
+      "moving": false,
+      "size": 268751,
+      "sha256": "ada5af6254792170b79556ac32cd93d7974c0e0e6cfa43fa4ade99495b9469e1",
+      "preview": "previews/sakura.webp",
+      "file": "v1/sakura-1.zip"
+    },
+    {
+      "id": "piringan",
+      "version": 1,
+      "name": {
+        "en": "Hoops",
+        "id": "Lingkar"
+      },
+      "moving": false,
+      "size": 321298,
+      "sha256": "389eac666fc2b1dd25d132e6f0e81c65bf50ebb8080344edf5a13be00050ebec",
+      "preview": "previews/piringan.webp",
+      "file": "v1/piringan-1.zip"
+    }
+  ]
+}

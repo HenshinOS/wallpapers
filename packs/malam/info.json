@@ -1,0 +1,11 @@
+{
+  "id": "malam",
+  "version": 1,
+  "name": {
+    "en": "Night ribbon",
+    "id": "Pita malam"
+  },
+  "author": "HenshinOS",
+  "license": "CC-BY-SA-4.0",
+  "moving": false
+}
